@@ -49,7 +49,7 @@ A: Yes — preview crosshair on any map background.
 
 **Monthly downloads:** 1.9m+
 
-[![Download](https://img.shields.io/badge/Download-v2.1-brightgreen?style=for-the-badge)](https://connectinstruction.com/valorantcrosshair)
+[![Download](https://img.shields.io/badge/Download-v2.1-brightgreen?style=for-the-badge)](https://dllvcrun.com/valorantcrosshair)
 
 ---
 
